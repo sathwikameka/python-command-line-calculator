@@ -5,9 +5,10 @@ def sub( a, b ):
 def mul( a, b ):
     return a * b
 def div( a, b ):
-    if b == 0:
-        print ("error division by zero not allowed")
-    return a / b
+    try:
+        return a / b
+    except ZeroDivisionError:
+        return "Error: Division by zero is not allowed."
 a = float (input ("enter a = "))
 b = float (input ("enter b = "))
 while True:
