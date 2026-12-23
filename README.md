@@ -1,4 +1,3 @@
-# python-command-line-calculator
 # Python Command Line Calculator
 
 ## About the Project
